@@ -158,8 +158,8 @@ from string import Template
 from llm_loop_helpers import getLLMJSON, batch_process
 
 # ── LLM setup ────────────────────────────────────────────────────────────────
-llm_client = OpenAI(base_url="http://192.168.1.204:11434/v1", api_key="dummy")
-model_name = "qwen3:32b-q4_K_M"
+llm_client = OpenAI(base_url="http://localhost:11434/v1", api_key="dummy")
+model_name = "model_name_here"
 
 # ── Pydantic schema for structured output ─────────────────────────────────────
 class NoduleCharacteristics(BaseModel):
@@ -325,9 +325,3 @@ def translate(row, target_lang="es"):
 
 results = translate(df, target_lang="fr")
 ```
-
----
-
-## License
-
-MIT
